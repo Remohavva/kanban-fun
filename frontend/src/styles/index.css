@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-pastel-blue via-pastel-purple to-pastel-pink min-h-screen;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/30 backdrop-blur-md border border-white/40 shadow-lg;
+  }
+  
+  .glass-hover {
+    @apply hover:bg-white/40 transition-all duration-200;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 rounded-lg glass glass-hover font-medium;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 rounded-lg glass border-white/50 focus:outline-none focus:ring-2 focus:ring-white/60;
+  }
+}
